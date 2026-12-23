@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birthday Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="site">    <b>Happy Birthday</b></h1>
+
+<nav role="tablist" aria-label="Pages">
+ <button role="tab">1 · Letter</button>
+ <button role="tab">2 · Gifts</button>
+ <button role="tab">3 · Message</button>
+ <button role="tab">4 · Memories</button>
+ <button role="tab">5 · Moments</button>
+ <button role="tab">6 · Reasons</button>
+ <button role="tab">7 · Our Song</button>
+ <button role="tab">8 · Honorable Mentions</button>
+</nav>
+
+<main class="stage">
+
+<!-- 1 · Letter -->
+<section class="white" data-step="0">
+ <h2>You've got mail!</h2>
+ <button class="envelope" data-action="next" aria-label="Open the letter"><span class="seal">♥</span></button>
+ <p>Tap the envelope to open</p>
+</section>
+
+<!-- 2 · Gifts -->
+<section class="white" data-step="1">
+ <h2>Gifts for you</h2>
+ <div class="gifts">
+  <button class="gift" data-pick="a"><div class="ph"><img src="images/IMG_3121.jpg" alt=""></div>Open me</button>
+  <button class="gift" data-pick="b"><div class="ph"> <img src="images/IMG_8057.jpg" alt=""> </div>Open me</button>
+  <button class="gift" data-pick="c"><div class="ph"><img src="images/IMG_5043.jpg" alt=""></div>Open me</button>
+ </div>
+</section>
+
+<!-- 3 · Message A (gift 1) -->
+<section class="blue letter" data-step="2" data-choice="a">
+ <div class="pics">
+  <div class="polaroid" style="transform:rotate(-5deg)"><div class="ph"><img src="images/IMG_3105.jpg" alt=""></div></div>
+  <div class="polaroid" style="transform:rotate(4deg)"><div class="ph"><img src="images/IMG_3104.jpg" alt=""></div></div>
+ </div>
+ <div class="txt">
+  <h2>Happy Birthday, My Love</h2>
+  <p>My Sweetest Saba ❤️
+
+Happy 18th birthday, my love!
+
+Who would’ve thought that one random text when you were 14 would lead me to someone so precious? Alhamdulillah, I found you. Your silly expressions, childish moments, warm hugs and all our little memories mean more to me than words can explain.
+
+I pray Allah blesses you with endless happiness, protects your smile and grants all your wishes. Inshallah, may He write us into each other’s futures so we can create a lifetime of beautiful memories together.
+
+Keep smiling, my little girl. You’ll always be my favourite person.
+
+Your Fahim loves you endlessly. ❤️</p>
+  <button class="next" data-action="next">Next</button>
+ </div>
+</section>
+
+<!-- 3 · Message B (gift 2) -->
+<section class="blue letter" data-step="2" data-choice="b">
+ <div class="pics">
+  <div class="polaroid" style="transform:rotate(-5deg)"><div class="ph"><img src="images/a1a.jpg" alt=""></div></div>
+  <div class="polaroid" style="transform:rotate(4deg)"><div class="ph"><img src="images/IMG_8051.jpg" alt=""></div></div>
+ </div>
+ <div class="txt">
+  <h2>Happy Birthday, My Love</h2>
+  <p>My Sweetest Saba ❤️
+
+Happy 18th birthday, my love!
+
+Who would’ve thought that one random text when you were 14 would lead me to someone so precious? Alhamdulillah, I found you. Your silly expressions, childish moments, warm hugs and all our little memories mean more to me than words can explain.
+
+I pray Allah blesses you with endless happiness, protects your smile and grants all your wishes. Inshallah, may He write us into each other’s futures so we can create a lifetime of beautiful memories together.
+
+Keep smiling, my little girl. You’ll always be my favourite person.
+
+Your Fahim loves you endlessly. ❤️</p>
+  <button class="next" data-action="next">Next</button>
+ </div>
+</section>
+
+<!-- 3 · Message C (gift 3) -->
+<section class="blue letter" data-step="2" data-choice="c">
+ <div class="pics">
+  <div class="polaroid" style="transform:rotate(-5deg)"><div class="ph"><img src="images/IMG_5044.jpg" alt=""></div></div>
+  <div class="polaroid" style="transform:rotate(4deg)"><div class="ph"><img src="images/IMG_5050.jpg" alt=""></div></div>
+ </div>
+ <div class="txt">
+  <h2>Happy Birthday, My Love</h2>
+  <p>My Sweetest Saba ❤️
+
+Happy 18th birthday, my love!
+
+Who would’ve thought that one random text when you were 14 would lead me to someone so precious? Alhamdulillah, I found you. Your silly expressions, childish moments, warm hugs and all our little memories mean more to me than words can explain.
+
+I pray Allah blesses you with endless happiness, protects your smile and grants all your wishes. Inshallah, may He write us into each other’s futures so we can create a lifetime of beautiful memories together.
+
+Keep smiling, my little girl. You’ll always be my favourite person.
+
+Your Fahim loves you endlessly. ❤️</p>
+  <button class="next" data-action="next">Next</button>
+ </div>
+</section>
+
+<!-- 4 · Memories A -->
+<section class="mem" data-step="3" data-choice="a">
+ <h2>Favorite Memories Together</h2>
+ <div class="board">
+  <div class="polaroid"><div class="ph"><img src="images/IMG_3108.jpg" alt=""></div></div>
+  <div class="polaroid"><div class="ph"><img src="images/IMG_3109.jpg" alt=""></div></div>
+  <div class="polaroid"><div class="ph"><img src="images/IMG_3106.jpg" alt=""></div></div>
+  <div class="polaroid"><div class="ph"><img src="images/IMG_3107.jpg" alt=""></div></div>
+ </div>
+ <button class="next" data-action="next">Next</button>
+</section>
+
+<!-- 4 · Memories B -->
+<section class="mem" data-step="3" data-choice="b">
+ <h2>Favorite Memories Together</h2>
+ <div class="board">
+  <div class="polaroid"><div class="ph"><img src="images/IMG_8057.jpg" alt=""></div></div>
+  <div class="polaroid"><div class="ph"><img src="images/IMG_7865.jpg" alt=""></div></div>
+  <div class="polaroid"><div class="ph"><img src="images/IMG_7869.jpg" alt=""></div></div>
+  <div class="polaroid"><div class="ph"><img src="images/IMG_7963.JPG" alt=""></div></div>
+ </div>
+ <button class="next" data-action="next">Next</button>
+</section>
+
+<!-- 4 · Memories C -->
+<section class="mem" data-step="3" data-choice="c">
+ <h2>Favorite Memories Together</h2>
+ <div class="board">
+  <div class="polaroid"><div class="ph"><img src="images/IMG_5043.jpg" alt=""></div></div>
+  <div class="polaroid"><div class="ph"><img src="images/IMG_5007.JPG" alt=""></div></div>
+  <div class="polaroid"><div class="ph"><img src="images/IMG_5001.jpg" alt=""></div></div>
+  <div class="polaroid"><div class="ph"><img src="images/IMG_5020.jpg" alt=""></div></div>
+ </div>
+ <button class="next" data-action="next">Next</button>
+</section>
+
+<!-- 5 · Moments A -->
+<section class="blue with" data-step="4" data-choice="a">
+ <div class="ph"><img src="images/IMG_3103.jpg" alt=""></div>
+ <div class="box">
+  <h2>Memories With You</h2>
+  <p>21st September, 2026 ❤️
+
+A PERFECTTTT DATEEEEE. Just me and youuu. No one else, just usss. We spent such beautiful quality time togetherrrr. My mom wasn’t home that day, so I got to spend some extraaa time with youuu, and I was completely tension-freeee. 😝 It was honestly one of the most perfect days everrrrr.
+
+I fed you with my own handsss, and you fed me toooo. And you know whattt? One of my absolute favourite things in this world is feeding you with my own handsss. There’s just something so special about it. Inshallahhhh, I’ll get to do this for the rest of my lifeeee. May Allah accept our prayers, bring us together in the most beautiful way, and let us marry each other happily. I want to spend a lifetime feeding you with my own handsss, taking care of you and making you feel loved in all the little waysss. ❤️
+And it wasn’t just thattt. We walked together, holding each other closeee. We kissed, we laughed, we teased each other and had SOOO MUCH FUNNN. Every little moment felt so special because it was with youuu.
+
+For the rest of my life, I want to hold your hand just like I did that day. I want to walk beside you, hold you close and never get tired of having you by my side. And I want to be held by you just as tightly as you held me that dayyy. I hope we never lose that feeling. I hope one day these little dates turn into our everyday life. Just you and me, together, for a lifetimeeee. 🥹❤️</p>
+  <button class="next" data-action="next">Next</button>
+ </div>
+ <div class="ph"><img src="images/IMG_3117.jpg" alt=""></div>
+</section>
+
+<!-- 5 · Moments B -->
+<section class="blue with" data-step="4" data-choice="b">
+ <div class="ph"><img src="images/IMG_7857.jpg" alt=""></div>
+ <div class="box">
+  <h2>Memories With You</h2>
+  <p>9th April, 2026 ❤️
+
+A veryyyy memorable day for meee. I wore the shirt you gifted me for my birthday, and it’s still myyyyy favouriteeee shirt. Andddd youuu woreee a sareeeee. OHHH MYYYY GODDD. HOWWW MARVELOUSSS YOU LOOKEDDD.
+
+You wereee lookingggg TOO BEAUTIFUL. Sooooooo prettyyyy that I genuinely couldn’t take my eyes off youuu. I still regret not being able to capture some good pictures of you that day -,-
+
+BUT IT’S NOT MY FAULT, TBHH. No camera in this entire world could ever capture your prettiness the way my eyes see youuu. No picture could ever do justice to how beautiful you looked that day.
+
+I swearrr, I LOVE LOVE LOVE seeing you in a saree. There’s just something about you in a saree that makes my heart gooooo AHHHHHH. I wish I could relive that day all over again, just to see you looking that beautiful one more time. ❤️</p>
+  <button class="next" data-action="next">Next</button>
+ </div>
+ <div class="ph"><img src="images/IMG_8067.jpg" alt=""></div>
+</section>
+
+<!-- 5 · Moments C -->
+<section class="blue with" data-step="4" data-choice="c">
+ <div class="ph"><img src="images/IMG_5011.jpg" alt=""></div>
+ <div class="box">
+  <h2>Memories With You</h2>
+  <p>31st January, 2026 ❤️
+
+TWIIIINING DAYYYYY 😝❤️. We woreee matchinggg matchinggg shirtssss. We looked soooo goooood togetherrr. Likeeee, we were literally made to match each otherrrr. Anddddd SPECIALLYYYY YOUUUU. YOU WERE LOOKING LIKE A LITTLLLEEEE BABYYYY DOLLLLL. -.- A tiny little doll that I could stare at alllll dayyy and never get tiredddd of. My favourite little doll whom I just LOVE LOVE LOVE being withhhh.
+
+It was such a beautiful dayyy. We clicked some really beautiful pictures together, and I still love looking back at themmm. Buttt I’m such a dumboooo. I didn’t smile properly and ended up making you feel bad. I really wish I had smiled more that day because I never want you to feel like I wasn’t enjoying those moments with you. I WASSSS. More than you can imagineee.
+I’m sorryyyyyyy. Sorryyyy sorryyyy sorrrrryyyyy. I wish I could go back to that moment and give you the biggest smile everrrr. Because being there with you, twinning with you and making those little memories together was something I’ll always cherishhhh. ❤️</p>
+  <button class="next" data-action="next">Next</button>
+ </div>
+ <div class="ph"><img src="images/IMG_5009.jpg" alt=""></div>
+</section>
+
+<!-- 6 · Reasons -->
+<!-- 6 · Reasons -->
+<section class="blue" data-step="5">
+ <div class="reasons-wrap">
+  <h2>Reasons Why I Love You</h2>
+  <div class="reasons">
+   <ul>
+    <li>I love your smile. There’s something about it that makes everything around me feel a little warmer. No matter how my day is going, your smile has the power to make my heart feel at peace.</li>
+
+    <li>I love the way you hold me tight. There’s a kind of comfort in your embrace that I can’t find anywhere else. It makes me feel like I’m exactly where I’m supposed to be.</li>
+
+    <li>I love making you laugh because hearing your laughter is one of my favourite sounds in the world. Sometimes, making you smile is all I want to do.</li>
+   </ul>
+   <div class="ph"><img src="images/IMG_7869.jpg" alt=""></div>
+   <ul>
+    <li>I love all the silly little things you do. Even the smallest, most random things about you make me fall for you a little more. You don’t even realise how adorable you are sometimes.</li>
+
+    <li>I love how you ask for my help, even when you can do things perfectly well on your own. It’s not about whether you need my help or not. It’s about the fact that you let me be a part of even the smallest moments of your life.</li>
+
+    <li>I love what you do after realising you’ve made a mistake. Instead of saying sorry, you come close to me and hold me like a little baby. And somehow, that little gesture says more than a thousand apologies ever could.</li>
+   </ul>
+  </div>
+
+  <p class="reasons-note">And these are just six of the countless reasons why I love you. I hope you never stop being the person you are. Happy birthday, my favourite person. May Allah bless you with all the happiness this world has to offer 🤍</p>
+
+  <button class="next" data-action="next">Next</button>
+ </div>
+</section>
+
+<!-- 7 · Our Song -->
+<section class="blue song" data-step="6">
+ <div class="vinyl paused" id="vinyl" title="Click to pause or play the spin"></div>
+ <div class="player">
+ <div class="row">
+  <button class="play" id="playBtn" aria-label="Play or pause the clip">▶</button>
+  <div class="meta">Car's Outside<small>by James Arthur</small></div>
+ </div>
+ <div class="bar" id="bar"><i></i></div>
+</div>
+</section>
+
+<!-- 8 · Honorable Mentions -->
+<section class="hm" data-step="7">
+ <h2>Honorable Mentions</h2>
+ <p>hover over a little heart, then tap to peek ♡</p>
+ <div class="spoils">
+  <button class="spoil" style="--d:0.35s" aria-pressed="false" aria-label="Reveal photo 1"><span class="in"><span class="face cover"><i>♥</i><b>tap me</b><em class="s1">✦</em><em class="s2">✦</em></span><span class="face back"><span class="ph"><img src="images/IMG_0979.JPG" alt=""></span></span></span></button>
+  <button class="spoil" style="--d:0.70s" aria-pressed="false" aria-label="Reveal photo 2"><span class="in"><span class="face cover"><i>♥</i><b>tap me</b><em class="s1">✦</em><em class="s2">✦</em></span><span class="face back"><span class="ph"><img src="images/IMG_0110.JPG" alt=""></span></span></span></button>
+  <button class="spoil" style="--d:1.05s" aria-pressed="false" aria-label="Reveal photo 3"><span class="in"><span class="face cover"><i>♥</i><b>tap me</b><em class="s1">✦</em><em class="s2">✦</em></span><span class="face back"><span class="ph"><img src="images/IMG_2869.JPG" alt=""></span></span></span></button>
+  <button class="spoil" style="--d:1.40s" aria-pressed="false" aria-label="Reveal photo 4"><span class="in"><span class="face cover"><i>♥</i><b>tap me</b><em class="s1">✦</em><em class="s2">✦</em></span><span class="face back"><span class="ph"><img src="images/4B8BCAA5-6569-4030-ADA3-1BD6A32CFCB1.JPG" alt=""></span></span></span></button>
+  <button class="spoil" style="--d:1.75s" aria-pressed="false" aria-label="Reveal photo 5"><span class="in"><span class="face cover"><i>♥</i><b>tap me</b><em class="s1">✦</em><em class="s2">✦</em></span><span class="face back"><span class="ph"><img src="images/8DC942BD-D435-4AF8-B37B-E3818CCDD40A.JPG" alt=""></span></span></span></button>
+  <button class="spoil" style="--d:2.10s" aria-pressed="false" aria-label="Reveal photo 6"><span class="in"><span class="face cover"><i>♥</i><b>tap me</b><em class="s1">✦</em><em class="s2">✦</em></span><span class="face back"><span class="ph"><img src="images/IMG_4638.JPG" alt=""></span></span></span></button>
+  <button class="spoil" style="--d:0.05s" aria-pressed="false" aria-label="Reveal photo 7"><span class="in"><span class="face cover"><i>♥</i><b>tap me</b><em class="s1">✦</em><em class="s2">✦</em></span><span class="face back"><span class="ph"><img src="images/IMG_4465.jpg" alt=""></span></span></span></button>
+  <button class="spoil" style="--d:0.40s" aria-pressed="false" aria-label="Reveal photo 8"><span class="in"><span class="face cover"><i>♥</i><b>tap me</b><em class="s1">✦</em><em class="s2">✦</em></span><span class="face back"><span class="ph"><img src="images/IMG_4244.jpg" alt=""></span></span></span></button>
+  <button class="spoil" style="--d:0.75s" aria-pressed="false" aria-label="Reveal photo 9"><span class="in"><span class="face cover"><i>♥</i><b>tap me</b><em class="s1">✦</em><em class="s2">✦</em></span><span class="face back"><span class="ph"><img src="images/IMG_4137.jpg" alt=""></span></span></span></button>
+  <button class="spoil" style="--d:1.10s" aria-pressed="false" aria-label="Reveal photo 10"><span class="in"><span class="face cover"><i>♥</i><b>tap me</b><em class="s1">✦</em><em class="s2">✦</em></span><span class="face back"><span class="ph"><img src="images/IMG_1215.jpg" alt=""></span></span></span></button>
+ </div>
+ <button class="next" data-action="restart">Start over</button>
+</section>
+
+</main>
+
+
+<audio id="bgm" src="background.mp3" loop preload="auto"></audio>
+<audio id="clip" src="our-song.mp3" preload="metadata"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
